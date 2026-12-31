@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dari Keahlian Jadi Produk</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Dari Keahlian Jadi Produk</h1>
+    <p class="sub">Temukan format produk digital yang cocok untuk Anda.</p>
+
+    <form id="form-produk">
+      <label for="nama">Nama Anda</label>
+      <input type="text" id="nama" placeholder="Contoh: Budi" maxlength="30" required>
+      
+      <label for="keahlian">Keahlian Anda</label>
+      <input type="text" id="keahlian" placeholder="Contoh: desain grafis" maxlength="50" required>
+
+      <label for="target">Siapa yang ingin dibantu?</label>
+      <input type="text" id="target" placeholder="Contoh: pemilik UMKM" maxlength="50" required>
+
+      <label for="waktu">Waktu luang per minggu</label>
+      <select id="waktu" required>
+        <option value="">Pilih waktu</option>
+        <option value="2">Kurang dari 3 jam</option>
+        <option value="5">3–7 jam</option>
+        <option value="10">Lebih dari 7 jam</option>
+      </select>
+
+      <label for="pengalaman">Tingkat pengalaman</label>
+      <select id="pengalaman" required>
+        <option value="">Pilih pengalaman</option>
+        <option value="1">Pemula (di bawah 1 tahun)</option>
+        <option value="2">Menengah (1–3 tahun)</option>
+        <option value="3">Ahli (di atas 3 tahun)</option>
+      </select>
+
+      <label for="cara">Cara berbagi yang paling nyaman</label>
+      <select id="cara" required>
+        <option value="">Pilih cara</option>
+        <option value="tulis">Menulis</option>
+        <option value="bicara">Berbicara langsung</option>
+        <option value="video">Merekam video</option>
+      </select>
+
+      <label for="tujuan">Tujuan utama</label>
+      <select id="tujuan" required>
+        <option value="">Pilih tujuan</option>
+        <option value="audiens">Membangun audiens</option>
+        <option value="uang">Menambah penghasilan</option>
+        <option value="reputasi">Membangun reputasi</option>
+      </select>
+
+      <button type="submit">Lihat Rekomendasi</button>
+    </form>
+
+    <section id="hasil" hidden></section>
+
+    <div id="aksi" class="aksi" hidden>
+      <button type="button" id="salin">Salin Hasil</button>
+      <button type="button" id="ulang">Coba Lagi</button>
+    </div>
+
+    <section class="riwayat">
+      <h3>Riwayat Terakhir</h3>
+      <ul id="riwayat"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
